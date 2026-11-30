@@ -1,6 +1,6 @@
 # Fands — website
 
-Static site for Fands, an AI implementation agency for small and mid-size US businesses, live at https://fands.io and hosted on Vercel.
+Static site for Fands, an AI creation and implementation agency for US businesses, live at https://fands.io and hosted on Vercel.
 
 ## Build
 
@@ -13,7 +13,7 @@ python build.py
 Each `src/*.html` starts with a one-line JSON header, for example:
 
 ```json
-{"out": "services.html", "path": "/services", "title": "AI Services for Small Businesses | Fands", "description": "...", "crumbs": [["Services", "/services"]], "priority": 0.9, "type": "CollectionPage"}
+{"out": "services.html", "path": "/services", "title": "AI Services for Business: Creation & Implementation | Fands", "description": "...", "crumbs": [["Services", "/services"]], "priority": 0.9, "type": "CollectionPage"}
 ```
 
 Optional keys: `hero` (home page sculpture and intro), `schema`, `noindex`, `og_type`, `type` (schema.org page type).

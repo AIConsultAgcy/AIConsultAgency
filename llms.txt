@@ -1,27 +1,27 @@
 # Fands
 
-> Fands is an AI implementation agency for small and mid-size businesses in the United States. It automates workflows, builds AI into the tools a business already uses, and produces content that keeps the brand in front of customers.
+> Fands is an AI agency that creates and implements AI systems for businesses in the United States. It automates workflows, builds AI into the tools a business already uses, and produces content that keeps the brand in front of customers.
 
 Fands sells implementation, not software. Clients start with a free 30-minute call, then a paid AI Readiness Audit, then fixed-price builds and a Managed AI Retainer with a monthly results review. Contact: hello@fands.io. Book a call: https://cal.com/fands/intro-call
 
 ## Services
 
-- [AI Services for Small Businesses](https://fands.io/services): Five AI practices: strategy and audit, workflow automation and AI integrations, AI content and search visibility, AI assistants, web development.
+- [AI Services for Business: Creation & Implementation](https://fands.io/services): Five AI practices: strategy and audit, workflow automation and AI integrations, AI content and search visibility, AI assistants, web development.
 - [AI Receptionist & Custom AI Agents](https://fands.io/services/ai-assistants): A 24/7 AI receptionist for calls, texts and chat that books appointments and hands off to a human, plus custom AI agents and apps.
 - [Business Process & Lead Automation](https://fands.io/services/ai-operations): Automate invoicing, onboarding and lead follow-up with n8n, Make and Zapier, add a knowledge assistant and train your team on AI.
-- [Website, E-commerce & App Development](https://fands.io/services/digital-development): Websites, online stores and web apps for small businesses, with AI chat, order automation and Shopify, Wix and WordPress integrations.
-- [AI Content, AI Search (GEO) & Local SEO](https://fands.io/services/media-growth): An AI content engine, visibility in ChatGPT, Gemini and Google AI Overviews, local SEO, paid media and branding for small businesses.
+- [Website, E-commerce & App Development](https://fands.io/services/digital-development): Websites, online stores and web apps for businesses, with AI chat, order automation and Shopify, Wix and WordPress integrations.
+- [AI Content, AI Search (GEO) & Local SEO](https://fands.io/services/media-growth): An AI content engine, visibility in ChatGPT, Gemini and Google AI Overviews, local SEO, paid media and branding for businesses.
 - [AI Readiness Audit & Managed AI Retainer](https://fands.io/services/strategy-entry): A paid AI readiness audit with process mapping, ROI estimate and a 30/60/90-day plan, then a retainer that keeps every system running.
 
 ## Process and company
 
-- [About Fands: AI Implementation Agency](https://fands.io/about): Fands is an AI implementation agency for small and mid-size US businesses. We don’t sell software: we implement it, measure it and keep it running.
+- [About Fands: AI Creation & Implementation Agency](https://fands.io/about): Fands is an AI agency that creates and implements AI systems for US businesses. We don’t sell software: we implement it, measure it and keep it running.
 - [Contact Fands: Book a Free AI Consultation](https://fands.io/contact): Tell us where the work gets stuck. Request a workflow review or book a free 30-minute call with Fands. We reply within two business days.
 - [How We Work: AI Implementation Process](https://fands.io/how-we-work): Five steps from a free call to a monthly review: AI readiness audit, strategy with a fixed quote, build and launch, measured results.
 
 ## Case studies
 
-- [AI Case Studies for Small Businesses](https://fands.io/case-studies): Projects Fands delivered: a website and CRM for an event agency, a real estate portal with AI import, an iOS app and a personal AI operating system.
+- [AI Case Studies: Systems We Built](https://fands.io/case-studies): Projects Fands delivered: a website and CRM for an event agency, a real estate portal with AI import, an iOS app and a personal AI operating system.
 - [EOI: Content, AI Search Visibility and Lead Capture](https://fands.io/case-studies/eoi-leadership-growth-engine): How Fands gave EOI, a leadership coaching and retreats practice, client video proof, AI search visibility, full tracking, a lead magnet and qualified booking.
 - [Estate Saudi: Real Estate Portal with AI Import](https://fands.io/case-studies/estate-saudi-real-estate-portal): Fands built Estate Saudi, a web portal for real estate agencies in Saudi Arabia with an interactive map, a developer database and AI-automated project loading.
 - [LifeOS: AI Assistant with Permanent Memory](https://fands.io/case-studies/lifeos-personal-operating-system): Fands built LifeOS: a web app and a Claude-powered Telegram assistant on an Obsidian knowledge base that remembers everything, plans, listens and analyzes.
@@ -31,7 +31,7 @@ Fands sells implementation, not software. Clients start with a free 30-minute ca
 
 ## Field Notes
 
-- [Field Notes: Practical AI for Small Business](https://fands.io/insights): Practical notes on finding, building and measuring useful AI workflows in a small or mid-size business. One useful idea every two weeks.
+- [Field Notes: Practical AI for Business](https://fands.io/insights): Practical notes on finding, building and measuring useful AI workflows in a business. One useful idea every two weeks.
 - [Your First AI Workflow Should Be Boring](https://fands.io/insights/first-workflow): A practical scorecard for choosing your first AI workflow, measuring the baseline, testing edge cases and deciding whether to expand.
 - [Get Found in AI Search: A Local Business Checklist](https://fands.io/insights/get-found-in-ai-answers-local-business): How local businesses show up in ChatGPT, Perplexity and Google AI answers, and a seven-step checklist to improve the odds of being recommended.
 - [AI Guardrails: Keep a Person in Control](https://fands.io/insights/keep-a-person-in-control-ai-guardrails): Six practical guardrails for business AI workflows: least privilege, approval gates, plain logs and more, including how prompt injection works.

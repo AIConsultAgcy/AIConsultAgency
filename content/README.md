@@ -6,7 +6,7 @@ Article structured data, the sources list, related notes, the RSS feed (`/feed.x
 
 ## Rules an article must follow
 
-1. **One idea, one reader problem.** Written for the owner of a small or mid-size US business. Plain English, no hype.
+1. **One idea, one reader problem.** Written for the owner or team lead of a US business. Plain English, no hype.
 2. **Length:** 600 words or more. Open with the problem, not with "In today's world".
 3. **Structure:** at least three `##` sections, `###` for sub-steps. The table of contents is built from the headings.
 4. **Key takeaways:** 3 to 5 short points in `takeaways`.

@@ -126,7 +126,7 @@ collections:
       - {name: updated, label: Last updated (only if you changed the article later), widget: string, required: false, hint: "Format YYYY-MM-DD"}
       - {name: order, label: Order among notes with the same date, widget: number, value_type: int, default: 50, required: false}
       - {name: label, label: Label on the card (for example Field Guide 008), widget: string}
-      - {name: category, label: Category, widget: string, default: AI for small business}
+      - {name: category, label: Category, widget: string, default: AI for business}
       - {name: tags, label: Tags (3 to 5, used for SEO and related notes), widget: list, field: {name: tag, label: Tag, widget: string}}
       - {name: minutes, label: Reading time in minutes (about 200 words per minute), widget: number, value_type: int, required: false}
       - {name: cover, label: Cover image (1600x1000, JPG, PNG or SVG), widget: image}

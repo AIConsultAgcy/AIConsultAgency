@@ -449,7 +449,7 @@ def post_page(p):
     updated = p.get('updated') or p.get('date', '')
     minutes = post_minutes(p)
     author = p.get('author') or DEFAULT_AUTHOR
-    category = p.get('category', 'AI for small business')
+    category = p.get('category', 'AI for business')
     meta = {'out': f'insights/{p["slug"]}.html', 'path': post_path(p), 'title': p['seo_title'], 'description': p['seo_description'],
             'priority': 0.6, 'type': 'WebPage', 'crumbs': crumbs, 'og_type': 'article', 'lastmod': updated}
     if cover:
@@ -489,9 +489,9 @@ def post_page(p):
                     ''.join(f'<li><a href="{s["url"]}" target="_blank" rel="noopener noreferrer">{esc(s["title"])}</a>' + (f' <span>{esc(s["publisher"])}</span>' if s.get('publisher') else '') + '</li>' for s in sources) +
                     '</ol></section>')
     main.append(f'<aside class="author-box"><p class="eyebrow">WRITTEN BY</p><p class="author-name">{esc(author.get("name", "Fands Team"))}</p>'
-                '<p>We are an AI implementation agency for small and mid-size businesses. We find where AI will pay off, build it into the way your team already works and measure the result.</p>'
+                '<p>We are an AI agency that creates and implements AI systems for businesses. We find where AI will pay off, build it into the way your team already works and measure the result.</p>'
                 '<a class="arrow-link" href="/about">About Fands {{i:right:15}}</a></aside>')
-    main.append('<aside class="subscribe-card"><p class="subscribe-title">One useful idea, every two weeks.</p><p>Workflow breakdowns and measurement methods for small and mid-size businesses. No hype.</p>'
+    main.append('<aside class="subscribe-card"><p class="subscribe-title">One useful idea, every two weeks.</p><p>Workflow breakdowns and measurement methods for businesses. No hype.</p>'
                 '<a class="button orange" href="/insights#field-notes-signup">Get Field Notes {{i:up-right:18}}</a></aside>')
     from urllib.parse import quote
     enc = quote(url, safe='')
@@ -503,7 +503,7 @@ def post_page(p):
     parts.append('<div class="post-layout wrap"><aside class="post-aside">' + toc_html(headings, extra) + share + '</aside><div class="post-main">' + ''.join(main) + '</div></div>')
     rel = related_posts(p)
     if rel:
-        parts.append('<section class="section wrap" aria-labelledby="more-notes"><div class="section-head"><h2 id="more-notes" data-reveal>Keep<br><span>reading.</span></h2><p>More field notes on putting AI to work in a small business.</p></div><div class="post-grid">' +
+        parts.append('<section class="section wrap" aria-labelledby="more-notes"><div class="section-head"><h2 id="more-notes" data-reveal>Keep<br><span>reading.</span></h2><p>More field notes on putting AI to work in your business.</p></div><div class="post-grid">' +
                      ''.join(post_card(o, 'h3', False) for o in rel) + '</div></section>')
     c_main = p.get('closing_main', 'Find the first')
     c_mid = p.get('closing_mid', 'useful')
@@ -538,7 +538,7 @@ def post_markdown(p):
     head = re.sub(r'\s+', ' ', head).strip()
     author = (p.get('author') or DEFAULT_AUTHOR).get('name', 'Fands Team')
     out = ['---', f'title: {json.dumps(p["card_title"], ensure_ascii=False)}', f'url: {url}', f'published: {p["date"]}', f'updated: {updated}',
-           f'author: {author}', f'category: {p.get("category", "AI for small business")}', 'tags: [' + ', '.join(p.get('tags', [])) + ']',
+           f'author: {author}', f'category: {p.get("category", "AI for business")}', 'tags: [' + ', '.join(p.get('tags', [])) + ']',
            f'description: {json.dumps(p["seo_description"], ensure_ascii=False)}', f'reading_time_minutes: {post_minutes(p)}', '---', '',
            f'# {head}', '', p['subtitle'], '']
     if p.get('takeaways'):
@@ -555,7 +555,7 @@ def post_markdown(p):
 
 def llms_full():
     posts = [p for p in load_posts() if not p.get('draft')]
-    head = '# Fands Field Notes: full text\n\n> Practical notes on putting AI to work in a small or mid-size business. Each note is also available as Markdown at its address plus .md.\n\n'
+    head = '# Fands Field Notes: full text\n\n> Practical notes on putting AI to work in a business. Each note is also available as Markdown at its address plus .md.\n\n'
     return head + '\n\n---\n\n'.join(post_markdown(p) for p in posts)
 
 
@@ -653,10 +653,10 @@ def feed_xml():
         pub = d.strftime('%a, %d %b %Y 08:00:00 +0000')
         items += (f'  <item><title>{htmllib.escape(p["card_title"])}</title><link>https://fands.io{post_path(p)}</link>'
                   f'<guid isPermaLink="true">https://fands.io{post_path(p)}</guid><pubDate>{pub}</pubDate>'
-                  f'<category>{htmllib.escape(p.get("category", "AI for small business"))}</category>'
+                  f'<category>{htmllib.escape(p.get("category", "AI for business"))}</category>'
                   f'<description>{htmllib.escape(p["card_summary"])}</description></item>\n')
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Fands Field Notes</title><link>https://fands.io/insights</link>'
-            '<description>Practical notes on putting AI to work in a small or mid-size business.</description><language>en-us</language>\n' + items + '</channel></rss>\n')
+            '<description>Practical notes on putting AI to work in a business.</description><language>en-us</language>\n' + items + '</channel></rss>\n')
 
 
 def generated_pages():

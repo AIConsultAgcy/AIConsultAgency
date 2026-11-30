@@ -1,6 +1,6 @@
 # Fands Field Notes: full text
 
-> Practical notes on putting AI to work in a small or mid-size business. Each note is also available as Markdown at its address plus .md.
+> Practical notes on putting AI to work in a business. Each note is also available as Markdown at its address plus .md.
 
 ---
 title: "Win the job in the first five minutes."
