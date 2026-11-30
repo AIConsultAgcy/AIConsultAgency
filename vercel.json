@@ -148,6 +148,16 @@
   ],
   "redirects": [
     {
+      "source": "/insights/first-work/flow",
+      "destination": "/insights/first-workflow",
+      "statusCode": 301
+    },
+    {
+      "source": "/case-studies/(accounting-firm-invoice-automation|home-services-lead-follow-up)",
+      "destination": "/case-studies",
+      "statusCode": 301
+    },
+    {
       "source": "/(src|content)/(.*)",
       "destination": "/",
       "permanent": false
