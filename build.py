@@ -24,6 +24,7 @@ ICONS = {
     'x': '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
     'linkedin': '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/>',
     'instagram': '<rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>',
+    'tiktok': '<path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>',
     'youtube': '<path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/>',
     'calendar': '<rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/>',
     'globe': '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',
@@ -85,7 +86,7 @@ FOOTER = '''<footer class="site-footer">
       <div><p class="fh">Explore</p><a href="/services">Services</a><a href="/how-we-work">How we work</a><a href="/case-studies">Case studies</a><a href="/insights">Field notes</a></div>
       <div><p class="fh">Company</p><a href="/about">About</a><a href="/contact">Contact</a><a href="/privacy">Privacy &amp; legal</a></div>
       <div><p class="fh">Get in touch</p><a href="mailto:hello@fands.io">hello@fands.io</a><a href="https://cal.com/fands/intro-call" {{{{cal}}}}>Book a free call {{{{i:up-right:14}}}}</a>
-        <div class="socials"><a href="https://www.linkedin.com/company/fands-ai/" target="_blank" rel="noopener noreferrer" aria-label="Fands on LinkedIn">{{{{i:linkedin:18}}}}</a><a href="https://www.instagram.com/fands.ai" target="_blank" rel="noopener noreferrer" aria-label="Fands on Instagram">{{{{i:instagram:18}}}}</a><a href="https://www.youtube.com/@fands-ai" target="_blank" rel="noopener noreferrer" aria-label="Fands on YouTube">{{{{i:youtube:18}}}}</a></div></div>
+        <div class="socials"><a href="https://www.linkedin.com/company/fands-ai/" target="_blank" rel="noopener noreferrer" aria-label="Fands on LinkedIn">{{{{i:linkedin:18}}}}</a><a href="https://www.instagram.com/fands.ai" target="_blank" rel="noopener noreferrer" aria-label="Fands on Instagram">{{{{i:instagram:18}}}}</a><a href="https://www.youtube.com/@fands-ai" target="_blank" rel="noopener noreferrer" aria-label="Fands on YouTube">{{{{i:youtube:18}}}}</a><a href="https://www.tiktok.com/@fands.io" target="_blank" rel="noopener noreferrer" aria-label="Fands on TikTok">{{{{i:tiktok:18}}}}</a></div></div>
     </nav></div>
   <div class="footer-word" aria-hidden="true">Fands<span>{mark}</span></div>
   <div class="footer-bottom"><span>© 2026 Fands · <em class="footer-slogan">From friction to flow.</em></span><nav class="footer-legal" aria-label="Legal"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/cookies">Cookies</a><a href="/privacy-choices">Your Privacy Choices</a></nav><a href="#main">Back to top ↑</a></div>
@@ -95,6 +96,7 @@ SCHEMA = {
     "@context": "https://schema.org", "@type": "ProfessionalService", "@id": SITE + "/#org", "name": "Fands",
     "url": SITE + "/", "logo": SITE + "/brand/icon-512.png", "image": SITE + "/brand/og-v2.png", "email": "hello@fands.io",
     "slogan": "From friction to flow.",
+    "sameAs": ["https://www.linkedin.com/company/fands-ai/", "https://www.instagram.com/fands.ai", "https://www.youtube.com/@fands-ai", "https://www.tiktok.com/@fands.io"],
     "description": "Fands is an AI agency that creates and implements AI systems for businesses in the United States. It automates workflows, builds AI into the tools a business already uses, and produces content that keeps the brand in front of customers.",
     "areaServed": {"@type": "Country", "name": "United States"},    "knowsAbout": ["workflow automation", "business process automation", "AI integrations", "AI content generation", "lead follow-up automation", "AI search visibility", "AI readiness audits", "AI assistants", "web development"],
     "makesOffer": [{"@type": "Offer", "name": "AI Readiness Audit & Roadmap"}, {"@type": "Offer", "name": "Managed AI Retainer"}, {"@type": "Offer", "name": "Business Process Automation"}, {"@type": "Offer", "name": "Lead-to-Revenue Automation"}, {"@type": "Offer", "name": "Knowledge Assistant & Analytics"}, {"@type": "Offer", "name": "AI Training & Enablement"}, {"@type": "Offer", "name": "AI Receptionist"}, {"@type": "Offer", "name": "Custom AI Agents & Apps"}, {"@type": "Offer", "name": "AI Content Engine"}, {"@type": "Offer", "name": "AI Search Visibility & Local SEO"}, {"@type": "Offer", "name": "Paid Media Management"}, {"@type": "Offer", "name": "Branding & Design"}, {"@type": "Offer", "name": "Web & App Development"}, {"@type": "Offer", "name": "Website & E-commerce Automation"}]}
@@ -239,6 +241,7 @@ FOLLOW = (
     '<a class="follow-card" href="https://www.linkedin.com/company/fands-ai/" target="_blank" rel="noopener noreferrer" data-track="Follow: LinkedIn"><i class="follow-ico">{{i:linkedin:24}}</i><span><b>LinkedIn</b><small>Company updates and new field notes</small></span>{{i:up-right:18}}</a>'
     '<a class="follow-card" href="https://www.instagram.com/fands.ai" target="_blank" rel="noopener noreferrer" data-track="Follow: Instagram"><i class="follow-ico">{{i:instagram:24}}</i><span><b>Instagram</b><small>Behind the scenes and short clips</small></span>{{i:up-right:18}}</a>'
     '<a class="follow-card" href="' + YT_CHANNEL + '" target="_blank" rel="noopener noreferrer" data-track="Follow: YouTube"><i class="follow-ico">{{i:youtube:24}}</i><span><b>YouTube</b><small>Workflow demos and walkthroughs</small></span>{{i:up-right:18}}</a>'
+    '<a class="follow-card" href="https://www.tiktok.com/@fands.io" target="_blank" rel="noopener noreferrer" data-track="Follow: TikTok"><i class="follow-ico">{{i:tiktok:24}}</i><span><b>TikTok</b><small>Quick tips and short videos</small></span>{{i:up-right:18}}</a>'
     '</div>')
 
 def video_thumb(v):

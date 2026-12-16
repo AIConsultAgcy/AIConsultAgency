@@ -320,6 +320,7 @@ html:has(.links-page){color-scheme:dark}
 .soc.ig:before{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
 .soc.in:before{background:#0a66c2}
 .soc.yt:before{background:#ff0033}
+.soc.tt:before{background:#010101}
 .soc:hover{transform:translateY(-4px) scale(1.06);border-color:transparent;color:#fff}
 .soc:hover:before{opacity:1}
 
@@ -918,7 +919,7 @@ a.post-card.soon .arrow-link{align-self:flex-start;margin-top:auto}
 .dark .post-card.soon p{color:#eef1f2}
 .vid-grid:has(>:nth-child(2):last-child){grid-template-columns:2fr 1fr}
 .follow-title{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#8793a0;font-weight:600;margin:46px 0 16px}
-.follow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.follow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .follow-card{display:flex;align-items:center;gap:16px;background:#141922;border-radius:18px;padding:20px 22px;box-shadow:inset 0 0 0 1px #ffffff12;color:#fff;transition:transform .3s,background .3s}
 .follow-card:hover{transform:translateY(-4px);background:#192029}
 .follow-ico{flex:none;display:grid;place-items:center;width:50px;height:50px;border-radius:15px;background:var(--accent);color:#101319;transition:background .3s,transform .35s cubic-bezier(.22,1,.36,1)}
@@ -928,7 +929,9 @@ a.post-card.soon .arrow-link{align-self:flex-start;margin-top:auto}
 .follow-card small{display:block;font-size:13px;color:#8f9ba7;margin-top:3px;line-height:1.35}
 .follow-card>svg{flex:none;color:#8f9ba7;transition:transform .25s,color .25s}
 .follow-card:hover>svg{color:var(--accent);transform:translate(2px,-2px)}
-@media(max-width:1100px){.follow{grid-template-columns:1fr}.vid-grid:has(>:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1280px){.follow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.follow{grid-template-columns:1fr}}
+@media(max-width:1100px){.vid-grid:has(>:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:767px){.vid-grid:has(>:nth-child(2):last-child){grid-template-columns:1fr}.follow-title{margin-top:36px}}
 
 /* home: the approach heading sits in one row like other section heads */
