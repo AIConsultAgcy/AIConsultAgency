@@ -249,6 +249,18 @@ html:has(.links-page){color-scheme:dark}
 .links-head .links-bio{max-width:360px;margin:12px auto 0;font-size:14px;line-height:1.55;color:#98a4b0;animation:links-rise .7s .18s cubic-bezier(.16,1,.3,1) both}
 .links-follow{margin:30px 0 0;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6f7b87}
 .links-follow+.links-social,.links-follow+.links-list{margin-top:12px}
+.sm-card{width:100%;margin-top:22px;padding:20px 14px 14px;border-radius:26px;text-align:center;border:1px solid #ff754766;background:linear-gradient(160deg,#ff754724,#ffffff08 60%);box-shadow:0 0 40px #ff754724;animation:links-rise .6s .27s cubic-bezier(.16,1,.3,1) both}
+.sm-card h2{margin:0;font-size:22px;font-weight:700;letter-spacing:-.02em;color:#fff}
+.sm-card p{margin:2px 0 14px;font-size:13px;color:#9aa6b2}
+.sm-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sm-tile{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0;padding:16px 8px 12px;border-radius:18px;background:#0d1117cc;border:1px solid #ffffff1c;color:#eef1f3;transition:transform .25s,border-color .25s}
+.sm-tile:hover{transform:translateY(-3px);border-color:#ffffff4d}
+.sm-tile strong{font-size:15px}.sm-tile small{font-size:12px;color:#8f9ba7}
+.sm-ico{display:grid;place-items:center;width:46px;height:46px;margin-bottom:6px;border-radius:14px;color:#fff}
+.sm-tile.ig .sm-ico{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+.sm-tile.tt .sm-ico{background:#000;box-shadow:inset 0 0 0 1px #ffffff33}
+.sm-tile.yt .sm-ico{background:#ff0033}
+.sm-tile.in .sm-ico{background:#0a66c2}
 .contact-ico.wa:hover{background:#25d366;border-color:#25d366;color:#fff}
 .contact-ico.tg:hover{background:#229ed9;border-color:#229ed9;color:#fff}
 .link-btn.save .link-ico{background:#ffffff14}
