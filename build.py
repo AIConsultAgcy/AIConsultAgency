@@ -283,9 +283,8 @@ def ld(obj):
 # Personal contact cards: one vCard per person, saved by the "Save contact" button on their links page.
 # The photo is embedded (base64), so the card shows a face once it is added to the phone's contacts.
 PEOPLE = {
-    'seimur': {'first': 'Seimur', 'last': 'Ibragimov', 'title': 'Co-founder', 'email': 'seimur@fands.io', 'phone': '+17862604988',
-               'url': 'https://seimur.fands.io', 'linkedin': 'https://www.linkedin.com/in/seimur-ibragimov/', 'telegram': 'https://t.me/seimur_ibr',
-               'whatsapp': 'https://wa.me/17862604988'},
+    'seimur': {'first': 'Seimur', 'last': 'Ibragimov', 'title': 'Co-founder', 'email': 'seimur@fands.io',
+               'url': 'https://seimur.fands.io', 'linkedin': 'https://www.linkedin.com/in/seimur-ibragimov/', 'telegram': 'https://t.me/seimur_ibr'},
     'faris': {'first': 'Faris', 'last': 'Batayneh', 'title': 'Co-founder', 'email': 'faris@fands.io', 'phone': '+16178004983', 'whatsapp': 'https://wa.me/16178004983',
               'url': 'https://faris.fands.io', 'linkedin': 'https://www.linkedin.com/in/farisba/'},
 }
