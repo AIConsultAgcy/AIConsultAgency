@@ -46,12 +46,13 @@
     var link = e.target.closest('a[href]');
     if (!link) return;
     var href = link.href || '', text = (link.getAttribute('data-track') || link.getAttribute('aria-label') || link.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 120);
-    if (/^(mailto|tel):/i.test(href)) return; // email clicks are reported as email_click below
+    if (/^mailto:/i.test(href)) return; // email clicks are reported as email_click below
+    if (/^tel:/i.test(href)) return track('cta_click', { link_text: text, link_url: 'tel' });
     var isOutbound = link.origin && link.origin !== location.origin;
     var isCal = link.hasAttribute('data-cal-link') || /cal\.com/i.test(href) || /book a (free )?call/i.test(text);
     if (isCal) track('cal_open', { link_text: text, link_url: href, page_section: (link.closest('section,footer,header') || {}).className || '' });
     else if (isOutbound) track('outbound_click', { link_text: text, link_url: href });
-    else if (link.matches('.button, .arrow-link, .text-link, .closing-link, .header-contact, .hub-card, .case-card, .cs-chips a, .related a, .leaks a, .lab-service, .link-btn')) track('cta_click', { link_text: text, link_url: href });
+    else if (link.matches('.button, .arrow-link, .text-link, .closing-link, .header-contact, .hub-card, .case-card, .cs-chips a, .related a, .leaks a, .lab-service, .link-btn') || link.closest('.links-page, .consent')) track('cta_click', { link_text: text, link_url: href });
   }, { passive: true });
 
   /* booking links open the Cal popup in place; without Cal they fall through to /contact */
@@ -286,10 +287,14 @@
   }
 
   /* pop-up forms: a button opens the native dialog; a click on the backdrop closes it */
+  /* links pages stay open behind: whatever navigates goes to a new tab */
+  if ($('.links-page')) $$('a[href]').forEach(function (a) {
+    if (!/^(mailto|tel):|\.vcf$/i.test(a.getAttribute('href'))) { a.target = '_blank'; a.rel = 'noopener'; }
+  });
   $$('[data-dialog]').forEach(function (b) {
     var dlg = document.getElementById(b.dataset.dialog);
     if (!dlg) return;
-    b.addEventListener('click', function () { dlg.showModal(); });
+    b.addEventListener('click', function () { dlg.showModal(); track('cta_click', { link_text: b.getAttribute('data-track') || b.textContent.trim(), link_url: '#' + dlg.id }); });
     dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
   });
 
