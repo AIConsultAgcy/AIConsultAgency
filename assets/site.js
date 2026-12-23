@@ -326,7 +326,7 @@
       e.preventDefault();
       if (!f.checkValidity()) { f.reportValidity(); return; }
       var d = {}; new FormData(f).forEach(function (val, k) { d[k] = String(val).trim(); });
-      d.kind = f.dataset.lead; d.source = location.pathname; d.elapsed = Date.now() - opened;
+      d.kind = f.dataset.lead; d.source = location.hostname + location.pathname; d.elapsed = Date.now() - opened; // hostname: subdomain pages all have the path "/"
       try { var a = JSON.parse(sessionStorage.getItem('fands_attr') || 'null'); if (a) d.attr = a; } catch (x) {}
       var label = btn.innerHTML; btn.disabled = true; btn.textContent = 'Sending…'; box.className = 'form-notice'; box.innerHTML = '';
       var m = cfg.mail(d), mail = 'mailto:hello@fands.io?subject=' + encodeURIComponent(m[0]) + '&body=' + encodeURIComponent(m[1]);
