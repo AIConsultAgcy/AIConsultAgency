@@ -5,6 +5,7 @@ import { rewrite } from '@vercel/functions';
 const MAP = {
   'links.fands.io': '/links',
   'seimur.fands.io': '/seimur',
+  'seimur.digital': '/seimur',
   'faris.fands.io': '/faris',
   'pitch.fands.io': '/pitch'
 };
