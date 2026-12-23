@@ -285,6 +285,14 @@
     paint();
   }
 
+  /* pop-up forms: a button opens the native dialog; a click on the backdrop closes it */
+  $$('[data-dialog]').forEach(function (b) {
+    var dlg = document.getElementById(b.dataset.dialog);
+    if (!dlg) return;
+    b.addEventListener('click', function () { dlg.showModal(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  });
+
   /* forms: post to /api/lead; if the hand-off is unavailable, open a prefilled email so nothing is lost */
   var interest = new URLSearchParams(location.search).get('interest');
   var sel = $('#interest'); if (sel && interest && $$('option', sel).some(function (o) { return o.value === interest; })) sel.value = interest;
